@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solución: Modal Centrado</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Ejercicio: Modal Centrado</h1>
+        <p>Haz clic en el botón para abrir el modal</p>
+        <button class="btn-open">Abrir Modal</button>
+        
+        <div class="info">
+            <h3>UNIVERSIDAD PRIVADA DOMINGO SAVIO</h3>
+            <ul>
+                <li>FACULTAD DE INGENIERÍA</li>
+                <li>Ingeniería de sistemas</li>
+            </ul>
+        </div>
+        </div>
+
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal">
+            <button class="btn-close" aria-label="Cerrar modal">&times;</button>
+            
+            <div id="registrationForm" class="modal-content active-content">
+                
+                <div class="modal-icon avatar-circular">
+                    <img src="UPDS2.png" alt="Logo Universidad" class="circular-img">
+                </div>
+                
+                <h2 class="university-title">REGISTRO DE ESTUDIANTE</h2>           
+                <form id="registroForm">
+                    <div class="form-group">
+                        <label for="nombre">Nombre Completo:</label>
+                        <input type="text" id="nombre" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="carnet">Carnet (ID):</label>
+                        <input type="text" id="carnet" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="ciudad">Ciudad:</label>
+                        <input type="text" id="ciudad" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="carrera">Carrera:</label>
+                        <input type="text" id="carrera" required>
+                    </div>
+                    <button type="submit" class="btn-modal-action">Registrar</button>
+                </form>
+            </div>
+            
+            <div id="successMessage" class="modal-content">
+                <div class="modal-icon success-icon">
+                    <svg width="64" height="64" viewBox="0 0 24 24" fill="none">
+                        <path d="M9 12l2 2 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/>
+                    </svg>
+                </div>
+                <h2>¡Registro Exitoso!</h2>
+                <p>Sus datos se han registrado con éxito.</p>
+                <button class="btn-modal-action btn-close-modal">Entendido</button>
+            </div>
+            
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
